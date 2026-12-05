@@ -1,0 +1,16 @@
+# Terraform generated files
+**/.terraform/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Terraform plans
+*.tfplan
+
+# Terraform lock file should be committed
+# Do NOT ignore .terraform.lock.hcl
+
+# Sensitive variables
+*.tfvars
+!*.tfvars.example
