@@ -1,11 +1,3 @@
-resource "aws_eip" "nat" {
-  domain = "vpc"
-
-  tags = merge(var.tags, {
-    Name = "${var.project_name}-nat-eip"
-  })
-}
-
 resource "aws_security_group" "ec2" {
   name        = "${var.project_name}-ec2-sg"
   description = "EC2 Security Group"
